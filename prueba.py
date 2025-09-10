@@ -1,2 +1,2 @@
 print("buenos días")
-print("hola")
+print("buen dia")
